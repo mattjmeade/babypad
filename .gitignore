@@ -1,0 +1,20 @@
+.stfolder
+.DS_Store
+node_modules/
+dist/
+build/
+.env
+.env.local
+babypad
+*.o
+*.dSYM/
+*.sync-conflict-*
+
+# Temporary audio / MIDI scratch exports
+scratch/
+tmp/
+*.tmp.wav
+*.tmp.aif
+*.tmp.aiff
+*.tmp.mid
+*.tmp.midi
